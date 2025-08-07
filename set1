@@ -1,0 +1,22 @@
+# AWS Basics
+An EC2 instance is not reachable via SSH – what steps will you take?
+Your EC2 app is running slow – how will you check CPU, memory, or network issues?
+Which AWS service will you recommend for storing & sharing large files securely worldwide?
+Your S3 bucket suddenly becomes inaccessible,what checks will you perform?
+How will you make a web application on EC2 highly available?
+
+# Networking / VPC
+Users can’t access an app in a private subnet – how will you make it accessible securely?
+What’s the difference between Security Groups and NACLs? Give a simple example.
+If a NAT Gateway fails, what happens to private subnet instances?
+
+# Docker
+Your Docker container is running but the app inside is not accessible – how will you debug it?
+You pushed a new Docker image but old containers are still running – how will you fix it?
+How will you reduce Docker image size for faster deployments?
+
+# Jenkins CI/CD 
+Your Jenkins pipeline fails at the build stage , what will you check first?
+Code is committed to GitHub but not deployed via Jenkins,how will you troubleshoot?
+How will you integrate security scans (like SonarQube/Trivy) into a Jenkins pipeline?
+A production app needs zero downtime deployment , how will you set it up in Jenkins?
